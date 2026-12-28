@@ -1,5 +1,39 @@
-# Eraser Fight
+# 지우개 싸움 (Eraser Fight) — 교실 책상 위 대결
 
-Play: https://yulianggoh.github.io/eraser-fight-play/
+교실 책상 위에서 지우개를 손가락으로 튕겨 친구 지우개 위로 뒤집어 올리는 3D 대결 게임입니다. 브라우저에서 바로 실행됩니다.
 
-This repo holds only the built game. Third-party licences are in `licenses.txt`.
+원작: [YuLiangGoh/eraser-fight-play](https://github.com/YuLiangGoh/eraser-fight-play). 이 저장소는 **비공식 한국어판**입니다.
+
+**플레이:** https://sigco3111.github.io/eraser-fight-play/
+
+## 게임 소개
+
+- 책상 위에 놓인 지우개를 튕겨 상대 지우개를 넘어뜨리거나 위로 올리면 이깁니다.
+- 지우개마다 무게와 마찰이 달라서, 소프트 60처럼 잘 튀는 지우개와 납작한 지우개가 다르게 싸웁니다.
+- 반 친구들이 차례로 도전하고, 이길 때마다 한마디씩 합니다. 반 전체를 이기면 챔피언이 됩니다.
+- 국기 지우개 컬렉션: 193개국 국기 지우개 중에서 골라 쓸 수 있고, 이름으로 검색합니다.
+- 젤리, 포도 젤리, 라임 젤리 같은 먹는 것(...) 지우개도 있습니다.
+- 리플레이와 포토 모드가 있어 방금 그 장면을 다시 보거나 사진으로 남길 수 있습니다.
+- 같은 화면 2인 대결과, 방을 만들어 하는 온라인 대결을 지원합니다.
+
+## 조작
+
+- 마우스나 터치로 지우개를 끌어 조준하고 세기를 정해 놓으면 튕깁니다.
+- 이름을 적고 시작하면 반 친구들과의 연속 대결이 이어집니다.
+- 온라인은 방을 만들고 코드를 친구에게 알려 주면 같은 방에서 겨룰 수 있습니다.
+
+## 기술
+
+- three.js 기반 WebGL 렌더링과 물리 엔진으로 지우개의 충돌·회전·뒤집힘을 계산합니다.
+- 빌드 결과물(`index.html`) 하나로 배포되는 정적 사이트로, GitHub Pages에서 별도 서버 없이 동작합니다.
+- 화면 글꼴은 원작의 Kalam(손글씨)과 Zilla Slab을 그대로 쓰고, 한국어는 Nanum Pen Script와 Noto Sans KR로 대체합니다.
+
+## 한국어판 안내
+
+- 메뉴, 방 만들기·참가 화면, 반 친구 대사, 이름표, 지우개·젤리 이름, 결과 문구까지 번역했습니다.
+- 원작에는 라이선스 파일이 없고 서드파티 라이선스 목록(`licenses.txt`)만 있습니다. 이 한국어판은 원작자에게 양해를 구하지 않은 비공식 판이며, 코드와 그래픽의 권리는 원작자에게 있습니다. 문제가 되면 저장소를 내리겠습니다.
+
+## 원본
+
+- 원작 저장소: https://github.com/YuLiangGoh/eraser-fight-play
+- 원작 플레이: https://yulianggoh.github.io/eraser-fight-play/
